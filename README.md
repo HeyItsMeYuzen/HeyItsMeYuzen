@@ -12,7 +12,7 @@
 
 - 🎓 Taking my **Master of Science in Data Science**
 - 📊 I build dashboards and analyses that turn raw data into clear, decision-ready stories
-- 🔍 Interested in data visualization, business analytics, and explainable, responsible AI
+- 🔍 Interested in data visualization, business analytics, artificial intelligence, machine learning
 - 💼 Looking for **Associate Data Scientist / Data Scientist** roles (hybrid or remote)
 
 ### 🛠️ Tools & skills
